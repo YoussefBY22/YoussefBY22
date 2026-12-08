@@ -55,15 +55,6 @@ Je construis des applications complètes, de la base de données à l'interface,
 </tr>
 </table>
 
-## 💡 Ce dont je suis le plus fier
-
-- **Une IA qui préfère refuser plutôt qu'inventer** : dans Cadrage, chaque phrase cite son passage source et passe un vérificateur ; sans preuve, le modèle refuse. Le fine-tuning a été **mesuré** sur des rapports jamais vus, puis dans l'application, puis sur un vrai rapport, et un second entraînement non meilleur n'a pas été adopté.
-- **De l'ingénierie sous contrainte** : un vrai rapport (74 constats) tient dans la fenêtre d'un modèle local sur un GPU de 4 Go, en découpant le travail par axes ; le code range les constats par le sens, le modèle rédige.
-- **L'IA avec filet de sécurité** : dans GymFlow, l'analyse des avis essaie Gemini, puis Hugging Face, puis un secours local par mots-clés. L'application ne tombe jamais en panne si une API refuse, et la raison du repli est affichée.
-- **Un serveur qui ne fait pas confiance au navigateur** : dans Cursus, la progression d'une vidéo est recalculée côté serveur, et les bonnes réponses d'un quiz ne sont jamais livrées avant la correction.
-- **Du temps réel fiable** : amis, présence en direct et messagerie, avec blocage, signalement et notifications push quand l'application est fermée.
-- **Un moteur de rendu vidéo maison** : un script texte devient une vidéo animée sans aucune API payante, avec un rendu partiel qui ne refait que les plans modifiés.
-
 ## 🛠️ Technologies
 
 **Mobile**
