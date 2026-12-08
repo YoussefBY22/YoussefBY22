@@ -20,13 +20,50 @@ Je construis des applications complètes, de la base de données à l'interface,
 
 ## 🏆 Mes meilleurs projets
 
-| | Projet | En bref |
-|---|---|---|
-| 🧭 | **[Cadrage — IA de cadrage de missions](https://github.com/YoussefBY22/Cadrage-GenerationDoc-IA)** | Une IA **100 % locale** qui lit des rapports d'audit et produit une **feuille de route par axes et par vagues**, des termes de référence et un cahier des charges, **chaque phrase citée et vérifiée**. Qwen3-4B **fine-tuné en QLoRA** (refus sans preuve 4/31 → 31/31), RAG hybride, FastAPI, Next.js, Power BI. Testé sur un vrai rapport de 53 pages. |
-| 🏋️ | **[GymFlow](https://github.com/YoussefBY22/GymFlow-Application-Salle-de-Sport)** | L'application complète d'une salle de sport : entraînement guidé, réservation de cours, boutique, communauté en temps réel et un **assistant IA qui connaît le club**. Application mobile Flutter. |
-| 🎓 | **[Cursus](https://github.com/YoussefBY22/Cursus-Plateforme-Elearning)** | Une plateforme de formation qui **mesure ce qu'on apprend vraiment** : vidéos à quiz bloquants, niveau de compétence de 0 à 99, badges et certificats vérifiables. |
-| 🎬 | **[Free AI Video Studio](https://github.com/YoussefBY22/Free-AI-Video-Studio)** | Un studio qui transforme **un simple script en short vertical animé** : personnage 3D, voix et sous-titres, sans aucune API payante. |
-| 💸 | **[Gestion de la trésorerie des associations](https://github.com/YoussefBY22/Gestion-Tresorerie-Associations)** | Le **cadre légal tunisien des associations** dans un seul outil : registre des dons, reçus, cotisations, factures et déclaration mensuelle (TVA, timbre, retenue à la source), conformes au décret-loi 2011-88. |
+<div align="center">
+
+<a href="https://github.com/YoussefBY22/Cadrage-GenerationDoc-IA"><img src="assets/pin-Cadrage-GenerationDoc-IA.svg" alt="Cadrage" width="495"></a>
+
+**Une IA 100 % locale qui lit des rapports d'audit et produit une feuille de route, des termes de référence et un cahier des charges, chaque phrase citée et vérifiée.** Qwen3-4B fine-tuné en QLoRA (refus sans preuve : 4/31 → 31/31), RAG hybride, FastAPI, Next.js, Power BI. Testé sur un vrai rapport de 53 pages.
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/YoussefBY22/GymFlow-Application-Salle-de-Sport"><img src="assets/pin-GymFlow-Application-Salle-de-Sport.svg" alt="GymFlow" width="100%"></a>
+
+🏋️ L'application complète d'une salle de sport : entraînement guidé, réservation de cours, boutique, communauté en temps réel et un **assistant IA qui connaît le club**. Flutter.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/YoussefBY22/Cursus-Plateforme-Elearning"><img src="assets/pin-Cursus-Plateforme-Elearning.svg" alt="Cursus" width="100%"></a>
+
+🎓 Une plateforme de formation qui **mesure ce qu'on apprend vraiment** : quiz bloquants, niveau de 0 à 99, badges et certificats vérifiables.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/YoussefBY22/Free-AI-Video-Studio"><img src="assets/pin-Free-AI-Video-Studio.svg" alt="Free AI Video Studio" width="100%"></a>
+
+🎬 Un studio qui transforme **un simple script en short vertical animé** : personnage 3D, voix et sous-titres, sans aucune API payante.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/YoussefBY22/Gestion-Tresorerie-Associations"><img src="assets/pin-Gestion-Tresorerie-Associations.svg" alt="Trésorerie des associations" width="100%"></a>
+
+💸 Le **cadre légal tunisien des associations** dans un seul outil : dons, reçus, cotisations, factures et déclaration mensuelle (décret-loi 2011-88).
+</td>
+</tr>
+</table>
+
+## 💡 Ce dont je suis le plus fier
+
+- **Une IA qui préfère refuser plutôt qu'inventer** : dans Cadrage, chaque phrase cite son passage source et passe un vérificateur ; sans preuve, le modèle refuse. Le fine-tuning a été **mesuré** sur des rapports jamais vus, puis dans l'application, puis sur un vrai rapport, et un second entraînement non meilleur n'a pas été adopté.
+- **De l'ingénierie sous contrainte** : un vrai rapport (74 constats) tient dans la fenêtre d'un modèle local sur un GPU de 4 Go, en découpant le travail par axes ; le code range les constats par le sens, le modèle rédige.
+- **L'IA avec filet de sécurité** : dans GymFlow, l'analyse des avis essaie Gemini, puis Hugging Face, puis un secours local par mots-clés. L'application ne tombe jamais en panne si une API refuse, et la raison du repli est affichée.
+- **Un serveur qui ne fait pas confiance au navigateur** : dans Cursus, la progression d'une vidéo est recalculée côté serveur, et les bonnes réponses d'un quiz ne sont jamais livrées avant la correction.
+- **Du temps réel fiable** : amis, présence en direct et messagerie, avec blocage, signalement et notifications push quand l'application est fermée.
+- **Un moteur de rendu vidéo maison** : un script texte devient une vidéo animée sans aucune API payante, avec un rendu partiel qui ne refait que les plans modifiés.
+
 ## 🛠️ Technologies
 
 **Mobile**
@@ -74,37 +111,16 @@ Je construis des applications complètes, de la base de données à l'interface,
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 💡 Ce dont je suis le plus fier
-
-- **Une IA qui préfère refuser plutôt qu'inventer** : dans Cadrage, chaque phrase cite son passage source et passe un vérificateur ; sans preuve, le modèle refuse. Le fine-tuning a été **mesuré** sur des rapports jamais vus, puis dans l'application, puis sur un vrai rapport, et un second entraînement non meilleur n'a pas été adopté.
-- **De l'ingénierie sous contrainte** : un vrai rapport (74 constats) tient dans la fenêtre d'un modèle local sur un GPU de 4 Go, en découpant le travail par axes ; le code range les constats par le sens, le modèle rédige.
-- **L'IA avec filet de sécurité** : dans GymFlow, l'analyse des avis essaie Gemini, puis Hugging Face, puis un secours local par mots-clés. L'application ne tombe jamais en panne si une API refuse, et la raison du repli est affichée.
-- **Un serveur qui ne fait pas confiance au navigateur** : dans Cursus, la progression d'une vidéo est recalculée côté serveur, et les bonnes réponses d'un quiz ne sont jamais livrées avant la correction.
-- **Du temps réel fiable** : amis, présence en direct et messagerie, avec blocage, signalement et notifications push quand l'application est fermée.
-- **Un moteur de rendu vidéo maison** : un script texte devient une vidéo animée sans aucune API payante, avec un rendu partiel qui ne refait que les plans modifiés.
-
 ## 📊 Activité GitHub
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YoussefBY22&show_icons=true&hide_border=true&theme=default" alt="Statistiques GitHub">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefBY22&layout=compact&hide_border=true&langs_count=8" alt="Langages les plus utilisés">
+<img src="assets/stats.svg" alt="Statistiques GitHub" width="48%">
+<img src="assets/langs.svg" alt="Langages les plus utilisés" width="48%">
 
-<img src="https://streak-stats.demolab.com?user=YoussefBY22&hide_border=true" alt="Série de contributions">
+<img src="assets/streak.svg" alt="Série de contributions" width="48%">
 
-</div>
-
-## 📌 Projets à la une
-
-<div align="center">
-
-<a href="https://github.com/YoussefBY22/Cadrage-GenerationDoc-IA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefBY22&repo=Cadrage-GenerationDoc-IA&hide_border=true" alt="Cadrage"></a>
-
-<a href="https://github.com/YoussefBY22/Cursus-Plateforme-Elearning"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefBY22&repo=Cursus-Plateforme-Elearning&hide_border=true" alt="Cursus"></a>
-<a href="https://github.com/YoussefBY22/Free-AI-Video-Studio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefBY22&repo=Free-AI-Video-Studio&hide_border=true" alt="Free AI Video Studio"></a>
-
-<a href="https://github.com/YoussefBY22/Gestion-Tresorerie-Associations"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefBY22&repo=Gestion-Tresorerie-Associations&hide_border=true" alt="Gestion de la trésorerie"></a>
-<a href="https://github.com/YoussefBY22/GymFlow-Application-Salle-de-Sport"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YoussefBY22&repo=GymFlow-Application-Salle-de-Sport&hide_border=true" alt="GymFlow"></a>
+<sub>Cartes générées chaque jour depuis mon propre dépôt, sans service externe.</sub>
 
 </div>
 
