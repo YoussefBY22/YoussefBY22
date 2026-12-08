@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: cartes
+  cancel-in-progress: false
+
 jobs:
   generer:
     runs-on: ubuntu-latest
@@ -28,4 +32,4 @@ jobs:
           git config user.name "YoussefBY22"
           git config user.email "126215955+YoussefBY22@users.noreply.github.com"
           git add assets
-          git diff --cached --quiet || (git commit -m "chore: met à jour les cartes du profil" && git push)
+          git diff --cached --quiet || (git commit -m "chore: met à jour les cartes du profil" && git pull --rebase && git push)
