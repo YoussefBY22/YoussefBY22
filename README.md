@@ -110,8 +110,6 @@ Je construis des applications complètes, de la base de données à l'interface,
 
 <img src="assets/streak.svg" alt="Série de contributions" width="48%">
 
-<sub>Cartes générées chaque jour depuis mon propre dépôt, sans service externe.</sub>
-
 </div>
 
 ## 📫 Me contacter
