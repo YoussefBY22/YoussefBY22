@@ -103,11 +103,11 @@ def contributions():
         totals["prs"] += d["totalPullRequestContributions"]
         totals["issues"] += d["totalIssueContributions"]
         totals["reviews"] += d["totalPullRequestReviewContributions"]
-        totals["total"] += d["contributionCalendar"]["totalContributions"]
         for w in d["contributionCalendar"]["weeks"]:
             for x in w["contributionDays"]:
                 days[x["date"]] = x["contributionCount"]
         year += 1
+    totals["total"] = sum(days.values())
     return days, totals, start.date()
 
 
@@ -207,6 +207,35 @@ def card_langs(public):
     return svg(495, 190, body, "Langages les plus utilisés")
 
 
+def card_calendar(days, total_year):
+    today = date.today()
+    start = today - timedelta(days=today.weekday() + 1 if today.weekday() != 6 else 0) - timedelta(weeks=51)
+    vals = [days.get((start + timedelta(days=i)).isoformat(), 0) for i in range(52 * 7)]
+    mx = max(vals) or 1
+    palette = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
+
+    def level(v):
+        return 0 if v == 0 else min(4, 1 + int(3 * (v - 1) / max(mx - 1, 1) + 0.0001))
+
+    body = (f'<text x="25" y="30" font-size="17" font-weight="600" fill="{ACCENT}">Contributions sur un an</text>'
+            f'<text x="470" y="30" font-size="11" fill="{MUTED}" text-anchor="end">{total_year} contributions</text>')
+    cell, gap, x0, y0 = 8, 1, 13, 46
+    for w in range(52):
+        for d in range(7):
+            day = start + timedelta(days=w * 7 + d)
+            if day > today:
+                continue
+            v = days.get(day.isoformat(), 0)
+            body += (f'<rect x="{x0 + w * (cell + gap)}" y="{y0 + d * (cell + gap)}" width="{cell}" height="{cell}" '
+                     f'rx="1.5" fill="{palette[level(v)]}"/>')
+    lx = 470 - 5 * 11 - 60
+    body += f'<text x="{lx - 6}" y="{y0 + 7 * 9 + 24}" font-size="10" fill="{MUTED}" text-anchor="end">Moins</text>'
+    for i, c in enumerate(palette):
+        body += f'<rect x="{lx + i * 11}" y="{y0 + 7 * 9 + 16}" width="8" height="8" rx="1.5" fill="{c}"/>'
+    body += f'<text x="{lx + 5 * 11 + 2}" y="{y0 + 7 * 9 + 24}" font-size="10" fill="{MUTED}">Plus</text>'
+    return svg(495, 160, body, "Calendrier des contributions")
+
+
 def wrap(text, width, lines):
     words, out, cur = text.split(), [], ""
     for w in words:
@@ -245,6 +274,8 @@ def main():
     public = [r for r in repos() if not r["private"]]
     write("stats.svg", card_stats(totals, since, public))
     write("streak.svg", card_streak(cur, cur_range, longest, best, totals["total"]))
+    year_ago = (date.today() - timedelta(days=365)).isoformat()
+    write("calendar.svg", card_calendar(days, sum(v for k, v in days.items() if k > year_ago)))
     write("langs.svg", card_langs(public))
     by_name = {r["name"]: r for r in public}
     for n in PINNED:

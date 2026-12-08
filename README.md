@@ -105,10 +105,13 @@ Je construis des applications complètes, de la base de données à l'interface,
 
 <div align="center">
 
-<img src="assets/stats.svg" alt="Statistiques GitHub" width="48%">
-<img src="assets/langs.svg" alt="Langages les plus utilisés" width="48%">
+<img src="assets/stats.svg" alt="Statistiques GitHub" width="49%">
+<img src="assets/langs.svg" alt="Langages les plus utilisés" width="49%">
 
-<img src="assets/streak.svg" alt="Série de contributions" width="48%">
+<img src="assets/streak.svg" alt="Série de contributions" width="49%">
+<img src="assets/calendar.svg" alt="Calendrier des contributions" width="49%">
+
+<sub>Cartes générées chaque jour depuis mon propre dépôt, sans service externe.</sub>
 
 </div>
 
